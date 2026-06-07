@@ -6,11 +6,13 @@ Served via GitHub Pages at: **https://bensiuuuuu23.github.io/plink-legal/**
 
 ## Documents
 
+- [Support](https://bensiuuuuu23.github.io/plink-legal/support.html)
 - [Privacy Policy](https://bensiuuuuu23.github.io/plink-legal/privacy.html)
 
 ## Structure
 
-- `index.html` — landing page listing all legal documents
+- `index.html` — landing page listing all documents
+- `support.html` — Support page (contact + FAQ)
 - `privacy.html` — Privacy Policy
 - `style.css` — shared styles
 
